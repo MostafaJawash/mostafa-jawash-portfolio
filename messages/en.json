@@ -1,0 +1,194 @@
+{
+  "meta": {
+    "title": "Mostafa Jawash | Portfolio",
+    "description": "Mostafa Jawash — Software Engineer, Full-Stack Developer and DevOps engineer from Syria, working in the NOC team at Cellusys. React, Next.js and Flutter apps, FastAPI backends, Docker, Kubernetes and CI/CD.",
+    "ogLocale": "en_US"
+  },
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "experience": "Experience",
+    "skills": "Skills",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "mainNav": "Main navigation",
+    "skipToContent": "Skip to content"
+  },
+  "theme": {
+    "toLight": "Switch to light mode",
+    "toDark": "Switch to dark mode"
+  },
+  "language": {
+    "label": "Change language",
+    "switchTo": "العربية"
+  },
+  "hero": {
+    "status": "Currently: NOC @ Cellusys",
+    "greeting": "Hi, I'm",
+    "name": "Mostafa Jawash",
+    "rolePrefix": "I'm a",
+    "roles": [
+      "Full-Stack Developer",
+      "DevOps Engineer",
+      "Backend Engineer (FastAPI)",
+      "Flutter Developer"
+    ],
+    "tagline": "Full-Stack Developer & DevOps Engineer building scalable backends, modern web & mobile apps, and reliable cloud-native infrastructure.",
+    "location": "Syria",
+    "viewWork": "View my work",
+    "downloadCv": "Download CV",
+    "techLabel": "Core technologies",
+    "photoAlt": "Portrait of Mostafa Jawash"
+  },
+  "about": {
+    "title": "About me",
+    "bio": "Full-stack developer with hands-on experience building backend services and front-end applications with React, Next.js and Flutter. I work across the full delivery cycle: API design, MySQL data modeling, containerization with Docker, and CI/CD pipelines with monitoring on Kubernetes. Currently working in the NOC team at Cellusys, after working on DCH (Data Clearing House) operations.",
+    "languagesTitle": "Languages",
+    "languages": [
+      {
+        "name": "Arabic",
+        "level": "Native"
+      },
+      {
+        "name": "English",
+        "level": "Intermediate"
+      },
+      {
+        "name": "French",
+        "level": "Beginner"
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "Portfolio",
+    "title": "Selected Work",
+    "subtitle": "Projects delivered with focus on performance, scalability and user experience.",
+    "count": {
+      "one": "1 project",
+      "other": "{count} projects"
+    },
+    "all": "All",
+    "filterLabel": "Filter projects by technology",
+    "liveDemo": "Live Demo",
+    "github": "GitHub",
+    "private": "Private",
+    "comingSoon": "Coming soon",
+    "empty": "No projects match this filter yet.",
+    "coverAlt": "{title} — project cover",
+    "tagLabels": {},
+    "gallery": "Gallery",
+    "photos": {
+      "one": "1 image",
+      "other": "{count} images"
+    },
+    "openGallery": "Open the {title} gallery",
+    "illustrative": "Illustrative preview of the interface",
+    "close": "Close gallery",
+    "prev": "Previous image",
+    "next": "Next image",
+    "imageOf": "{current} / {total}"
+  },
+  "pipeline": {
+    "eyebrow": "DevOps",
+    "title": "How I Ship",
+    "subtitle": "From the first commit to production monitoring — the delivery pipeline I work with.",
+    "steps": [
+      {
+        "id": "code",
+        "title": "Code",
+        "tool": "Git",
+        "text": "Version control with Git, feature branches and merge requests on GitHub & GitLab."
+      },
+      {
+        "id": "ci",
+        "title": "CI/CD",
+        "tool": "GitLab CI",
+        "text": "Automated pipelines that build and test every change before it ships."
+      },
+      {
+        "id": "build",
+        "title": "Build",
+        "tool": "Docker",
+        "text": "Services packaged into reproducible, lightweight container images."
+      },
+      {
+        "id": "deploy",
+        "title": "Deploy",
+        "tool": "Kubernetes",
+        "text": "Deployments and services rolled out to Kubernetes clusters."
+      },
+      {
+        "id": "monitor",
+        "title": "Monitor",
+        "tool": "Grafana · Zabbix",
+        "text": "Grafana dashboards and Zabbix alerts that track system health and processing jobs to catch issues early."
+      }
+    ],
+    "terminalTitle": "deploy.sh — bash"
+  },
+  "experience": {
+    "eyebrow": "Career",
+    "title": "My Work Experience",
+    "subtitle": "My journey so far — tap a story or scroll through the timeline.",
+    "present": "Present",
+    "educationTitle": "Education",
+    "storiesLabel": "Career stories",
+    "storiesHint": "Tap a circle to watch the story",
+    "watchStory": "Watch story",
+    "current": "Current",
+    "kinds": {
+      "work": "Work",
+      "volunteer": "Volunteer",
+      "training": "Training",
+      "education": "Education"
+    },
+    "rolesCount": {
+      "one": "1 role",
+      "other": "{count} roles"
+    },
+    "story": {
+      "close": "Close story",
+      "prev": "Previous",
+      "next": "Next",
+      "pause": "Pause",
+      "play": "Play",
+      "progress": "Slide {current} of {total}",
+      "dialog": "Story: {title}",
+      "highlight": "Highlight",
+      "tapHint": "Tap the sides to move · hold to pause"
+    }
+  },
+  "skills": {
+    "eyebrow": "Toolbox",
+    "title": "Skills & Technologies",
+    "subtitle": "The languages, frameworks and tools I use to design, build and run software.",
+    "categories": {
+      "backend": "Backend",
+      "frontend": "Frontend",
+      "databases": "Databases",
+      "devops": "DevOps & Infrastructure",
+      "noc": "NOC & Technical Support",
+      "practices": "Practices & Tools",
+      "languages": "Languages"
+    },
+    "footer": "Continuous learning — always adding new tools to the stack."
+  },
+  "contact": {
+    "eyebrow": "Let's connect",
+    "title": "Need a scalable backend, a modern app, or reliable infrastructure?",
+    "subtitle": "Get in touch — I'll get back to you as soon as possible.",
+    "gmail": "Gmail",
+    "whatsapp": "WhatsApp",
+    "telegram": "Telegram",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "phone": "Phone",
+    "letsConnect": "Let's connect"
+  },
+  "footer": {
+    "rights": "© 2026 Mostafa Jawash. All rights reserved.",
+    "backToTop": "Back to top",
+    "social": "Social links"
+  }
+}

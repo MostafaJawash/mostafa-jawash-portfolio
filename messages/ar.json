@@ -1,0 +1,210 @@
+{
+  "meta": {
+    "title": "مصطفى جواش | معرض الأعمال",
+    "description": "مصطفى جواش — مهندس برمجيات ومطوّر Full-Stack ومهندس DevOps من سوريا، يعمل ضمن فريق NOC في Cellusys. تطبيقات React وNext.js وFlutter، وأنظمة خلفية بـ FastAPI، مع Docker وKubernetes وCI/CD.",
+    "ogLocale": "ar_SY"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "projects": "المشاريع",
+    "experience": "الخبرات",
+    "skills": "المهارات",
+    "contact": "تواصل",
+    "openMenu": "فتح القائمة",
+    "closeMenu": "إغلاق القائمة",
+    "mainNav": "التنقل الرئيسي",
+    "skipToContent": "انتقل إلى المحتوى"
+  },
+  "theme": {
+    "toLight": "التبديل إلى الوضع الفاتح",
+    "toDark": "التبديل إلى الوضع الداكن"
+  },
+  "language": {
+    "label": "تغيير اللغة",
+    "switchTo": "English"
+  },
+  "hero": {
+    "status": "حاليًا: فريق NOC في Cellusys",
+    "greeting": "مرحبًا، أنا",
+    "name": "مصطفى جواش",
+    "rolePrefix": "أعمل",
+    "roles": [
+      "مطوّر Full-Stack",
+      "مهندس DevOps",
+      "مهندس أنظمة خلفية (FastAPI)",
+      "مطوّر Flutter"
+    ],
+    "tagline": "مطوّر Full-Stack ومهندس DevOps، أبني أنظمة خلفية قابلة للتوسّع، وتطبيقات ويب وموبايل حديثة، وبنية تحتية سحابية موثوقة.",
+    "location": "سوريا",
+    "viewWork": "استعرض أعمالي",
+    "downloadCv": "تحميل السيرة الذاتية",
+    "techLabel": "أبرز التقنيات",
+    "photoAlt": "صورة شخصية لمصطفى جواش"
+  },
+  "about": {
+    "title": "نبذة عني",
+    "bio": "مطوّر Full-Stack أمتلك خبرة عملية في بناء الخدمات الخلفية، وتطوير الواجهات والتطبيقات باستخدام React وNext.js وFlutter. أعمل على كامل دورة التسليم: تصميم واجهات API، ونمذجة قواعد بيانات MySQL، والحاويات باستخدام Docker، وخطوط CI/CD مع المراقبة على Kubernetes. أعمل حاليًا ضمن فريق NOC في شركة Cellusys، بعد أن عملت في عمليات DCH (غرفة مقاصّة البيانات).",
+    "languagesTitle": "اللغات",
+    "languages": [
+      {
+        "name": "العربية",
+        "level": "اللغة الأم"
+      },
+      {
+        "name": "الإنجليزية",
+        "level": "متوسط"
+      },
+      {
+        "name": "الفرنسية",
+        "level": "مبتدئ"
+      }
+    ]
+  },
+  "projects": {
+    "eyebrow": "أعمالي",
+    "title": "أعمال مختارة",
+    "subtitle": "مشاريع نفّذتها مع تركيز على الأداء وقابلية التوسّع وتجربة المستخدم.",
+    "count": {
+      "zero": "لا توجد مشاريع",
+      "one": "مشروع واحد",
+      "two": "مشروعان",
+      "few": "{count} مشاريع",
+      "many": "{count} مشروعًا",
+      "other": "{count} مشروع"
+    },
+    "all": "الكل",
+    "filterLabel": "تصفية المشاريع حسب التقنية",
+    "liveDemo": "معاينة مباشرة",
+    "github": "GitHub",
+    "private": "خاص",
+    "comingSoon": "قريبًا",
+    "empty": "لا توجد مشاريع تطابق هذا التصنيف حاليًا.",
+    "coverAlt": "{title} — صورة المشروع",
+    "tagLabels": {
+      "AI": "ذكاء اصطناعي",
+      "Dashboard": "لوحة تحكم",
+      "Responsive": "تصميم متجاوب"
+    },
+    "gallery": "معرض الصور",
+    "photos": {
+      "zero": "لا صور",
+      "one": "صورة واحدة",
+      "two": "صورتان",
+      "few": "{count} صور",
+      "many": "{count} صورة",
+      "other": "{count} صورة"
+    },
+    "openGallery": "فتح معرض صور {title}",
+    "illustrative": "عرض توضيحي للواجهات",
+    "close": "إغلاق المعرض",
+    "prev": "الصورة السابقة",
+    "next": "الصورة التالية",
+    "imageOf": "{current} / {total}"
+  },
+  "pipeline": {
+    "eyebrow": "DevOps",
+    "title": "كيف أُطلق مشاريعي",
+    "subtitle": "من أول commit حتى مراقبة بيئة الإنتاج — خط التسليم الذي أعمل به.",
+    "steps": [
+      {
+        "id": "code",
+        "title": "الكود",
+        "tool": "Git",
+        "text": "إدارة الإصدارات بـ Git، مع فروع للميزات وطلبات دمج على GitHub وGitLab."
+      },
+      {
+        "id": "ci",
+        "title": "CI/CD",
+        "tool": "GitLab CI",
+        "text": "خطوط آلية تبني كل تعديل وتختبره قبل إطلاقه."
+      },
+      {
+        "id": "build",
+        "title": "البناء",
+        "tool": "Docker",
+        "text": "تغليف الخدمات في صور حاويات خفيفة وقابلة لإعادة الإنتاج."
+      },
+      {
+        "id": "deploy",
+        "title": "النشر",
+        "tool": "Kubernetes",
+        "text": "نشر التطبيقات والخدمات على عناقيد Kubernetes."
+      },
+      {
+        "id": "monitor",
+        "title": "المراقبة",
+        "tool": "Grafana · Zabbix",
+        "text": "لوحات Grafana وتنبيهات Zabbix تتابع صحة الأنظمة ومهام المعالجة لاكتشاف المشكلات مبكرًا."
+      }
+    ],
+    "terminalTitle": "deploy.sh — bash"
+  },
+  "experience": {
+    "eyebrow": "المسيرة المهنية",
+    "title": "خبراتي العملية",
+    "subtitle": "رحلتي حتى الآن — شاهد القصص أو مرّر عبر الخط الزمني.",
+    "present": "حتى الآن",
+    "educationTitle": "التعليم",
+    "storiesLabel": "قصص المسيرة المهنية",
+    "storiesHint": "اضغط على دائرة لمشاهدة القصة",
+    "watchStory": "شاهد القصة",
+    "current": "حاليًا",
+    "kinds": {
+      "work": "عمل",
+      "volunteer": "تطوّع",
+      "training": "تدريب",
+      "education": "تعليم"
+    },
+    "rolesCount": {
+      "zero": "لا أدوار",
+      "one": "دور واحد",
+      "two": "دوران",
+      "few": "{count} أدوار",
+      "many": "{count} دورًا",
+      "other": "{count} دور"
+    },
+    "story": {
+      "close": "إغلاق القصة",
+      "prev": "السابق",
+      "next": "التالي",
+      "pause": "إيقاف مؤقت",
+      "play": "تشغيل",
+      "progress": "الشريحة {current} من {total}",
+      "dialog": "قصة: {title}",
+      "highlight": "أبرز المهام",
+      "tapHint": "اضغط على الأطراف للتنقل · اضغط مطولًا للإيقاف"
+    }
+  },
+  "skills": {
+    "eyebrow": "أدواتي",
+    "title": "المهارات والتقنيات",
+    "subtitle": "اللغات وأطر العمل والأدوات التي أستخدمها لتصميم البرمجيات وبنائها وتشغيلها.",
+    "categories": {
+      "backend": "الأنظمة الخلفية",
+      "frontend": "الواجهات الأمامية",
+      "databases": "قواعد البيانات",
+      "devops": "DevOps والبنية التحتية",
+      "noc": "NOC والدعم الفني",
+      "practices": "الممارسات والأدوات",
+      "languages": "لغات البرمجة"
+    },
+    "footer": "تعلّم مستمر — أضيف دائمًا أدوات جديدة إلى مهاراتي."
+  },
+  "contact": {
+    "eyebrow": "لنتواصل",
+    "title": "تحتاج نظامًا خلفيًا قابلًا للتوسّع، أو تطبيقًا حديثًا، أو بنية تحتية موثوقة؟",
+    "subtitle": "تواصل معي — وسأرد عليك في أقرب وقت ممكن.",
+    "gmail": "Gmail",
+    "whatsapp": "واتساب",
+    "telegram": "تيليغرام",
+    "linkedin": "لينكدإن",
+    "github": "GitHub",
+    "phone": "الهاتف",
+    "letsConnect": "لنتواصل"
+  },
+  "footer": {
+    "rights": "© 2026 مصطفى جواش. جميع الحقوق محفوظة.",
+    "backToTop": "العودة إلى الأعلى",
+    "social": "روابط التواصل"
+  }
+}
